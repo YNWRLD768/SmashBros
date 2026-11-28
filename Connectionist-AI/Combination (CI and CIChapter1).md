@@ -1,3 +1,29 @@
+## Contents
+
+1. [Chapter 1: What Is Artificial Intelligence (AI)?](#chapter-1-what-is-artificial-intelligence-ai)
+   - [AI Technologies Include](#ai-technologies-include)
+   - [Fundamental Components of AI](#fundamental-components-of-ai)
+   - [Types of AI by Capability](#types-of-ai-by-capability)
+   - [Types of AI by Functionality](#types-of-ai-by-functionality)
+   - [Stages of LLM Training](#stages-of-llm-training)
+2. [Chapter 2: Machine Learning Methods](#chapter-2-machine-learning-methods)
+   - [Supervised Learning](#supervised-learning)
+   - [Unsupervised Learning](#unsupervised-learning)
+3. [Chapter 3: Machine Learning, Deep Learning, and Neural Networks](#chapter-3-machine-learning-deep-learning-and-neural-networks)
+   - [Deep Learning and Key Subfields](#deep-learning-and-key-subfields)
+   - [Neural Networks](#neural-networks)
+4. [Chapter 4: Connectionist AI — Learning Patterns from Examples](#chapter-4-connectionist-ai--learning-patterns-from-examples)
+   - [1. Chapter Introduction: The Harbor-17 Images](#1-chapter-introduction-the-harbor-17-images)
+   - [2. What Is Connectionist AI?](#2-what-is-connectionist-ai)
+   - [3. Artificial Neurons](#3-artificial-neurons)
+   - [4. Neural Network Structure](#4-neural-network-structure)
+   - [5. Training Versus Inference](#5-training-versus-inference)
+   - [6. How Data Structures Connect to Neural Networks](#6-how-data-structures-connect-to-neural-networks)
+   - [7. Prediction Errors and Limitations](#7-prediction-errors-and-limitations)
+   - [8. Activity B: Evaluate an AI Lead](#8-activity-b-evaluate-an-ai-lead)
+   - [9. End-of-Chapter Review](#9-end-of-chapter-review)
+   - [10. References](#10-references)
+   
 # Chapter 1: What Is Artificial Intelligence (AI)?
 
 Artificial intelligence (AI) is technology that enables computers and machines to simulate human learning, comprehension, problem solving, decision making, creativity, and autonomy.
