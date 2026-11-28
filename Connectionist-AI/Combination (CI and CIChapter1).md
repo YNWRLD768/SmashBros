@@ -1,387 +1,311 @@
-# **Chapter One**
+# Chapter 1: What Is Artificial Intelligence (AI)?
 
-
-# What is artificial intelligence (AI)?
----
-
-Artificial intelligence (AI) is technology that enables computers and machines to simulate human learning, comprehension, problem solving, decision making, creativity and autonomy.
+Artificial intelligence (AI) is technology that enables computers and machines to simulate human learning, comprehension, problem solving, decision making, creativity, and autonomy.
 
 Applications and devices equipped with AI can see and identify objects. They can understand and respond to human language. They can learn from new information and experience. They can make detailed recommendations to users and experts. They can act independently, replacing the need for human intelligence or intervention (a classic example being a self-driving car).
 
-But in 2024, most AI researchers, practitioners and most AI-related headlines are focused on breakthroughs in generative AI (gen AI), a technology that can create original text, images, video and other content. To fully understand generative AI, it’s important to first understand the technologies on which generative AI tools are built: machine learning (ML) and deep learning.
+Most AI researchers, practitioners, and AI-related headlines focus heavily on breakthroughs in generative AI (gen AI), a technology that can create original text, images, video, and other content. To fully understand generative AI, it helps to first understand the technologies on which generative AI tools are built: machine learning (ML) and deep learning.
 
-We have all used AI, and have seen how powerful it can be but do we really know what it consists of, below we will try our best to explain that.
+We have all used AI and seen how powerful it can be, but do we really know what it consists of? Below, we will break down the core ideas behind it.
 
-## AI Technologies Include:
-* Autonomous vehicles         
-* Biometrics
-* Chatbot      
-* Facial and voice recognition 
-* Image generation 
-* Digital Assistants 
-* Generative AI tools 
-* GPS navigation 
-* Personalized marketing and many more
+## AI Technologies Include
 
-![thumbnail](../assets/mmexport1792743985589.jpg)
----
----
+- Autonomous vehicles
+- Biometrics
+- Chatbots
+- Facial and voice recognition
+- Image generation
+- Digital assistants
+- Generative AI tools
+- GPS navigation
+- Personalized marketing, and many more
+
+![AI applications thumbnail](../assets/mmexport1792743985589.jpg)
 
 ## Fundamental Components of AI
 
-**Data: -** AI systems learn and make decisions based on data, and they require large quantities of information to train effectively, especially for machine learning (ML) models.
+- **Data:** AI systems learn and make decisions based on data, and they require large quantities of information to train effectively, especially for machine learning (ML) models.
+- **Algorithms:** Algorithms are the sets of rules or procedures AI systems use to process data and make decisions. Machine learning algorithms, for instance, learn and make predictions and decisions without explicit programming.
+- **Computing Power:** AI algorithms often need significant computing resources to process large quantities of data and run complex calculations.
 
-**Algorithms: -** Algorithms are the sets of rules AI systems use to process data and make decisions. Machine learning algorithms, for instance, learn and make predictions and decisions without explicit programming.
+As we have seen above, AI needs data to learn and make decisions or answer prompts. There are multiple ways to train AI, and we will look at the main approaches below. First, it helps to see what training AI actually means by comparing how an AI learns with how a child learns:
 
-**Computing Power: -** AI algorithms often need significant computing resources to process large quantities of data and run complex algorithms.
-
-* As we seen above AI needs data to learn and be capable to make small decisions or give us answers to the prompts we put. There are multiple ways of to train AI, but we will look at the major three ones:-
----
-* But first we need to know what training AI actually means; We can compare an AI with a child on how it trains to understand things:-
----
 | AI | A Child |
 | --- | --- |
-| *Given a massive amount of data to make it remember* | *Exposed to an environment of people and materials* |
-| *Decrease or increase the volume based on performance* | *Given positive reinforcement every time it does something good* |
+| *Given a massive amount of data to recognize patterns and remember* | *Exposed to an environment of people, language, and materials* |
+| *Adjusts parameters based on performance and error feedback* | *Given feedback and reinforcement as they learn what works* |
 
-* Modern LLMs (large language models), like ChatGPT, use what's called reinforcement learning from human feedback, RLHF, to train a reward model which then is used to train the language model.
+Modern large language models (LLMs), such as ChatGPT, use reinforcement learning from human feedback (RLHF) to train a reward model, which is then used to guide the language model.
 
-* Basically, we attempt to instill an untrained model with weights selected through human preference (which looks more like a cat? which sentence is more polite?). This then automates the process and scales it to superhuman levels which are capable of training massive models like ChatGPT with hopefully something close to what the humans initially intended.
+In short, we try to shape an untrained model's parameters using human preference signals (for example, which image looks more like a cat, or which response is more helpful and polite). This automates and scales feedback to train large models closer to what people intend.
 
-* AI training is the computational process of teaching an AI model to recognize patterns and logic within data. It transforms raw information like text, code, or images into intelligence, enabling the AI to perform tasks it wasn't explicitly programmed for-such as reasoning, problem-solving, and content generation.
+AI training is the computational process of teaching an AI model to recognize patterns and logic within data. It transforms raw information—like text, code, or images—into learned representations, enabling the AI to perform tasks it was not explicitly programmed for, such as reasoning, problem solving, and content generation.
 
-* AI models have varied intelligence, but it is not just model specific, it also happens within different versions of a model based and we classify it as:-
+### Types of AI by Capability
 
-    ##                     1. Narrow AI(Weak AI).
+AI models vary in capability, and researchers often classify them into three levels:
 
-* Weak AI, or Artificial Narrow Intelligence (ANI), refers to those systems that are designed to perform specific tasks or solve particular problems within a defined scope—they cannot think or make decisions beyond them. Unlike humans, who can apply intelligence across different situations, Narrow AI operates under set constraints without general cognitive abilities.
+#### 1. Narrow AI (Weak AI)
 
-* A great example would be the algorithm that recommends us the videos we watch.
+Narrow AI, or Artificial Narrow Intelligence (ANI), refers to systems designed to perform specific tasks or solve particular problems within a defined scope—they cannot think or make decisions outside those boundaries. Unlike humans, who can transfer intelligence across many different situations, Narrow AI operates under set constraints without general cognitive abilities.
 
-    ##                      2. General AI(Strong AI),
+A familiar example is a recommendation system that suggests videos you might want to watch.
 
-* Unlike the previous one, this one possesses the ability to think to apply previous information to a new situation it stumbles on.
+#### 2. General AI (Strong AI)
 
-* The amusing thing is still a concept and hasn't been made yet.
+Unlike Narrow AI, Artificial General Intelligence (AGI) would possess the ability to reason and apply knowledge across a wide range of unfamiliar tasks and situations.
 
-    ##                      3. Superintelligent AI.
+General AI is still a theoretical concept and has not been built yet.
 
-* This introduces a level of intelligence that surpasses human intelligence, and we be able to solve most of everything.
+#### 3. Superintelligent AI
 
-* This is also hypothetical.
+Superintelligence describes a level of intelligence that surpasses human intelligence across most domains and complex problems.
+
+This category is also hypothetical.
+
+### Types of AI by Functionality
+
+We can also classify AI based on how it handles memory and interaction:
+
+#### 1. Reactive Machines
+
+Reactive machines are the most basic form of AI. These systems respond to specific inputs with predetermined outputs without storing past experiences or learning from history over time. They react in real time, making them useful for straightforward tasks.
+
+Search and retrieval systems in simple form are a common example.
+
+#### 2. Limited Memory AI
+
+Unlike reactive machines, limited memory AI can store and use recent information or past data to make decisions and improve over time.
+
+Self-driving cars fall into this category as they track nearby vehicles, lane lines, and recent movement.
+
+#### 3. Theory of Mind AI
+
+Theory of Mind AI is a research area aimed at understanding human cues, intentions, and emotions.
+
+For example, if someone yells at a navigation app out of frustration, it still gives standard routing instructions rather than offering emotional support, though conversational systems continue to improve in tone and context awareness.
+
+#### 4. Self-Aware AI
+
+Self-aware AI is a hypothetical stage often seen in science fiction in which a system possesses consciousness and self-awareness.
+
+### Stages of LLM Training
+
+Training modern AI models—especially large language models—typically involves three main stages:
+
+#### 1. Pre-Training Phase
+
+Pre-training is the initial, large-scale learning phase in which a model is trained on massive, general-purpose datasets—such as text, images, audio, or video—to learn broad patterns and representations. This phase relies heavily on machine learning techniques and distributed computing systems.
+
+At this stage, the AI builds foundational capabilities, such as understanding language patterns, recognizing visual features, and spotting relationships in data. It is resource-intensive and typically done once to create a general base model.
+
+A core capability developed here is next-token prediction, where the model predicts the next token (word piece or character) in a sequence.
+
+#### 2. Post-Training Phase
+
+Post-training is the refinement stage where a pre-trained model is adapted for specific tasks, behaviors, or domains through techniques like fine-tuning and instruction tuning.
+
+During post-training, the model is trained on targeted examples and prompts to improve instruction following, domain terminology (such as healthcare, law, or finance), and safety alignment.
+
+If pre-training is like building broad foundational knowledge, post-training is more like specialized job training.
+
+#### 3. Reinforcement Learning from Human Feedback (RLHF)
+
+In RLHF, human reviewers rank different model responses. A reward model learns from these rankings to score outputs, helping guide the model toward responses that are more accurate, helpful, and safe.
+
+---
+
+# Chapter 2: Machine Learning Methods
+
+When training AI models, there are several major machine learning paradigms. Below is a look at supervised learning and unsupervised learning.
+
+## Supervised Learning
+
+Supervised learning is a machine learning technique where an algorithm is trained on **labeled data**—examples that pair an input with a known target output or label (much like a flashcard that pairs a picture with its name).
+
+The model learns a mapping from inputs $x$ to outputs $y$, often written as $y = f(x)$. During training, it compares its predictions against the ground-truth labels and adjusts its internal parameters to reduce error. Once trained, it uses those learned patterns to predict outputs on new, unseen data—a capability called **generalization**.
+
+### Main Types of Supervised Learning
+
+#### 1. Classification
+
+Classification predicts discrete category labels (such as "spam" vs. "not spam," or "cat" vs. "dog").
+
+- **Binary classification** chooses between two classes (for example, yes/no or pass/fail).
+- **Multi-class classification** chooses among three or more classes (for example, identifying vehicle types).
+
+Common uses include spam detection, image recognition, and automated sorting.
+
+#### 2. Regression
+
+Regression models relationships between input variables and a **continuous numerical output**—predicting a quantity or value rather than a discrete category.
+
+Examples include estimating house prices, temperatures, or salaries.
+
+### Common Supervised Learning Algorithms
+
+#### 1. Linear and Logistic Regression
+
+- **Linear regression** models a continuous numerical output using a linear relationship (such as a straight line in two dimensions).
+- **Logistic regression** is used for classification tasks (commonly binary) and outputs probabilities mapped along an S-shaped (sigmoid) curve.
+
+#### 2. Decision Trees and Random Forests
+
+A **decision tree** is a single tree-like model that splits data based on feature thresholds until it reaches a leaf node with a prediction. Decision trees are easy to visualize and interpret, though a single deep tree can easily overfit the training data.
+
+![Decision tree diagram](../assets/Drawn/Connectionist%20AI/01.png)
+
+A **random forest** is an ensemble of many decision trees trained together and combined (for example, by majority vote or averaging). Instead of relying on one tree, it aggregates predictions across many trees to improve generalization and reduce overfitting.
+
+![Random forest diagram](../assets/Drawn/Connectionist%20AI/02.png)
+
+- **Bootstrapping (Bagging):** Each tree is trained on a random sample of rows drawn with replacement from the training dataset.
+- **Feature Randomness:** When splitting a node, each tree considers only a random subset of features rather than every feature.
+
+#### 3. Support Vector Machines (SVMs)
+
+An SVM separates classes of data in a feature space by finding a decision boundary (a **hyperplane**—a line in 2D, a plane in 3D, or a higher-dimensional boundary) that maximizes the gap between classes.
+
+- **Hyperplane:** The decision boundary that divides classes in feature space.
+- **Support Vectors:** The data points closest to the hyperplane; moving or removing them can shift the boundary.
+- **Margin:** The distance between the hyperplane and the nearest support vectors. SVMs aim for a wide margin to help the model generalize to unseen data.
+
+#### 4. K-Nearest Neighbors (KNN)
+
+KNN is a distance-based algorithm that assumes similar data points sit close together in feature space. To make a prediction for a new point, it measures distance to stored training examples, finds the $k$ nearest neighbors, and combines their labels (such as taking a majority vote).
+
+![K-nearest neighbors example](<../assets/images (1).png>)
+
+#### 5. Gradient Boosting
+
+Gradient boosting builds an ensemble of weak models (often small decision trees) sequentially, where each new model is trained to correct errors (such as residual errors) left by the previous models combined.
+
+## Unsupervised Learning
+
+Unsupervised learning finds patterns, groupings, or structure in **unlabeled data** without predefined target labels.
+
+Instead of comparing predictions to answer keys, the algorithm analyzes feature similarities, distances, or distributions in the dataset itself.
+
+### Common Unsupervised Learning Techniques
+
+#### 1. Clustering
+
+Clustering groups similar data points together into clusters so items within a cluster are more similar to each other than to items in other clusters.
+
+It is useful for exploring data structure and segmenting items when labels are not available.
+
+![Clustering data example](../assets/Clustering_Data.png)
+
+#### 2. Association Rule Learning
+
+Association learning discovers "if-then" relationships or co-occurrence patterns in large datasets—for example, noticing that customers who buy a certain item frequently buy another related item as well.
+
+![Association-based learning example](../assets/mmexport1792743999844.jpg)
+
+Recommendation and retail systems often use co-occurrence patterns to suggest related items based on what a user is currently viewing or buying.
+
+#### 3. Dimensionality Reduction
+
+Dimensionality reduction reduces the number of input features (variables) in a dataset while preserving as much useful information as possible.
+
+It can reduce noise, lower storage and computation costs, make high-dimensional data easier to visualize, and help spot unusual points or anomalies.
+
+![Dimensionality reduction illustration](../assets/lda.jpeg)
+
+While unsupervised learning can uncover useful structure without manual labeling, models can still pick up noisy patterns or spurious correlations in the data if not evaluated carefully.
 
 ---
 
-* Also we classify AI based on functionalities, as: -
+# Chapter 3: Machine Learning, Deep Learning, and Neural Networks
 
-    ##                      1. Reactive Machines.
+One helpful way to view AI is as a set of overlapping and nested concepts developed over decades: AI as the broad goal of smart behavior in machines, **machine learning** as learning patterns from data rather than hard-coding every rule, and **deep learning** as machine learning using multi-layered neural networks.
 
-* Reactive machine AI refers to the most basic level of artificial intelligence. These systems respond to specific inputs with predetermined outputs without the ability to store data or learn from past experiences. They are designed to react in real time, making them effective for straightforward tasks. 
+The core idea of machine learning is that training a model on representative data allows it to **generalize**—making accurate predictions or decisions on new data it encounters in real-world use. Once a model is trained and deployed to run on new inputs, that operational step is called **inference**.
 
-* A great example for these will also be YouTube's search engine.
+## Deep Learning and Key Subfields
 
-    ##                      2. Limited Memory AI.
+### Deep Learning
 
-* Unlike the previous one this model will be able to store data to help it "evolve" or learn.
+Deep learning is a specialized branch of machine learning that uses **artificial neural networks with multiple layers** ("deep" refers to having multiple hidden layers) to learn hierarchical representations directly from data, often reducing the need for manual feature engineering on complex inputs like images, audio, and text.
 
-* Self-driving cars are under this category of AI.
+### Natural Language Processing (NLP)
 
-    ##                      3. Theory of Mind AI
+Natural language processing focuses on helping computers process, understand, analyze, and generate human language—enabling tasks like translation, text classification, summarization, and conversational assistants.
 
-* This is an AI in the works with an aim of to understand human cues and emotions.
+![Smart speaker / voice assistant](../assets/smartspeakers-2048px-echospot.jpg)
 
-* If someone yells at Google Maps out of frustration, it will still deliver the same traffic updates without offering reassurance or support. However, advancements like ChatGPT are beginning to improve in this regard.
+## Neural Networks
 
-    ##                      4. Self-Aware AI.
+An **artificial neural network** is a model made of interconnected units called **neurons** arranged in layers that transform numerical inputs into outputs using learned **weights** and **biases**.
 
-* This a stage of AI that we see in movies or read about in books, where an AI model would possess consciousness.
-___
-___
+![Neural network diagram](../assets/62dc0501-8dda-4bd7-9ba9-fa1a9b8c7cb4-l.jpg)
 
-* **There are three stages of AI training where the AI slowly develops: -**
+Neural networks take loose inspiration from biological nervous systems, where connected neurons pass signals, though artificial neurons are mathematical functions rather than biological cells.
 
-    ##                                     1. Pre - Training Phase.
+In a simplified text example like spam filtering, an email's features (such as word counts or token patterns) pass through layers of neurons. Early layers can pick up basic word signals, while deeper layers combine them into higher-level patterns that help score whether a message looks like spam or legitimate mail.
 
-* Pre training is the initial, large-scale learning phase in which a model is trained on massive, general-purpose datasets-such as text, images, audio, or video-to learn broad patterns and representations. This phase draws heavily on advances in machine learning theory and large-scale distributed systems.
+### Weights and Biases
 
-* At this stage the AI gets the basic knowledge it has, such as understanding different languages, recognizing images, and it will be able to identify any relationship between data. This stage looks a lot like how child grows into his/her environment.
+- **Weights:** Numerical multipliers that control how strongly an input or connection affects a neuron's weighted sum.
+- **Biases:** Additional parameters that shift a neuron's activation threshold, allowing it to activate more or less easily.
 
-* This stage is resource-intensive and only done once to build the foundation or the base. 
+![Weights illustration](../assets/0_8whNUtmL6VIueydp.png)
 
-* At this stage the AI can do most of the things it is suppose to do, and one of maybe the most useful ones is, token-prediction, where the AI predicts the next word or character helping the process be faster.
+![Biases illustration](../assets/68d15da9135586b01fd081ef_ee4f3802.png)
 
-    ##                                     2. Post - Training Phase.
+During training, the network adjusts its weights and biases to reduce prediction errors. Because models learn complex numerical combinations across many parameters, their internal decisions can sometimes be hard to interpret—even when they perform well on a task.
 
-* Post training is the refining period where we suit the AI for a specific task or domain. At this point the only thing we need to do is fine-tuning where we add restrictions, TOS, and customer service.
+### Network Layers
 
-* The AI is given human-crafted prompts to tune its conversation capability and safety.
+- **Input Layer:** Receives the initial numerical features representing the input data.
+- **Hidden Layers:** Intermediate layers of neurons between the input and output layers that transform representations step by step.
+- **Output Layer:** Produces the network's final output (such as a class score or prediction).
 
-* If pre-training is like teaching a model foundational skills in school, post-training is job training. For example, a large language model can be post-trained to perform sentiment analysis, translation, or understanding of domain-specific language in fields like healthcare, law, or finance.
+Adding more layers and parameters increases model capacity—allowing networks to learn more complex functions—but also increases compute requirements and the risk of overfitting if data or regularization is insufficient.
 
-    ##                                     3. Reinforcement Learning From Human Feedback(RLHF).
+### Core Training Steps
 
-* Humans rank different AI responses. A reward model uses these rankings to teach the AI which answers are accurate, helpful and safe.
+Training a neural network typically repeats three core steps across batches of data:
+
+#### 1. Forward Propagation
+
+Input data moves forward from the input layer, through hidden layers, to the output layer:
+
+1. **Weighted Sum (Linear Step):** Each neuron multiplies its inputs by their weights, sums them, and adds a bias.
+2. **Activation Function:** A function—such as **ReLU**, **Sigmoid**, or **Tanh**—transforms the sum, introducing non-linearity so the network can learn complex patterns rather than only linear combinations.
+
+| Activation Function | Typical Behavior |
+| --- | --- |
+| **ReLU** | Outputs $x$ if $x > 0$, and $0$ otherwise; fast and widely used in hidden layers. |
+| **Sigmoid** | Squashes real values smoothly into $(0, 1)$, useful for probabilities or binary outputs. |
+| **Tanh** | Squashes real values smoothly into $(-1, 1)$, centered around zero. |
+
+#### 2. Loss Calculation
+
+A **loss function** (or cost function) measures how far the network's predicted output ($\hat{y}$) is from the true target output ($y$). Training aims to minimize this loss.
+
+#### 3. Backpropagation
+
+**Backpropagation** uses calculus (the chain rule) to propagate error signals backward through the network from the output layer toward the input layer, computing gradients so an optimizer (like gradient descent) can update weights and biases to lower the loss.
+
+### Common Neural Network Architectures
+
+- **Convolutional Neural Networks (CNNs):** Designed for grid-structured data like images, using convolutional filters to detect local features (edges, textures, shapes) and build higher-level visual representations.
+- **Recurrent Neural Networks (RNNs):** Designed for sequential data, using recurrent connections to carry information across steps in a sequence.
+- **Transformers:** A modern sequence architecture that uses self-attention mechanisms to model relationships across tokens in parallel, forming the backbone of most modern LLMs.
+
+### How Deep Learning Scales in Practice
+
+- **Hierarchical Feature Learning:** Lower layers capture simple, local features, while deeper layers combine them into more abstract concepts.
+- **Hardware Acceleration:** Training deep networks requires massive numbers of matrix and tensor operations, so **GPUs** and specialized AI accelerators are widely used to run parallel computations much faster than standard CPUs alone.
+
 ---
 
-# **Chapter Two**
+# Chapter 4: Connectionist AI — Learning Patterns from Examples
 
-* But while doing this there are three methods to train the AI, which are: -
-
-    ##                                      1. Supervised Learning.
-
-* This a machine learning technique where an algorithm is trained from labeled data, like a flashcard that says "This is a person eating corn" matching inputs to known outputs.
-
-* The machine learns mapping first where it maps the input and the outputs using a mathematical expression y=f(x), to map inputs "x" to outputs "y".
-
-* The model compares its predictions against the ground truth labels and adjusts its internal parameters to minimize errors. We call this error adjustment.
-
-* After this training is done the model uses its learned relations ships to predict and produce an output for a new, unseen data. We call this generalization.
-
----
----
-
-* There are two main types of supervised learning: -
-
-    ### 1. Classification.
-
-* This predicts categorical discrete labels (male vs female, dog vs cat).
-
-* When there are only two possible classes, we call it binary classification, when there is more than two classes we call it, multi-class classification.
-
-* We use classification in email spam detection, image and object recognition and etcetera.
-
-* As an example of supervised learning, consider an image classification model created to recognize images of vehicles and determine which type of vehicle they are. Such a model can power the CAPTCHA tests many websites use to detect spam bots.
-
-    ### 2. Regression.
-
-* Regression is used to understand the relationship between dependent and independent variables. In regression problems, the output is a continuous value, and models attempt to predict the target output.
-
-* So basically its main goal is to predict a value or a quantity.
-
-* It predicts and produces and value for a house price and salaries, etcetera.
-
-* Supervised learning uses multiple algorithms, those are : -
-
-    #### 1. Linear and Logistic Regressions.
-
-* Linear regression predicts continuous numerical values along a straight line, while logistic regression predicts categorical (binary) probabilities along an S-shaped curve.
-    
-    * Linear regression uses a continuous metric output (like price, temperature, or salary).
-    * Logistic regression uses a categorical or binary output (like yes/no, pass/fail, or spam/not spam).
-
-    #### 2. Decision Tree and Random Forest.
-
-* **Decision tree** is a single model, while a random forest is an ensemble model made up of many individual decision trees working together.
-![decision tree](../assets/Drawn/Connectionist%20AI/01.png)
-
-* Decision tree starts from a single node and splits it to the feature that provides the cleanest separations until it reaches a leaf node which then gives the final prediction. It is easy to visualize and kind of mimics human decision making but it is also prone to overfitting and makes up new data.
-
-* A **Random Forest** fixes the flaws of a single decision tree by creating a "forest" of many independent trees (often hundreds) and aggregating their answers. It relies on the concept that a collective crowd of average models will outperform a single "expert" model.
-![random forest](../assets/Drawn/Connectionist%20AI/02.png)
-
-    * **Bootstrapping (Bagging): -** Each tree is trained on a random sample of the rows from the dataset, sampled with replacement.
-    * **Feature Randomness: -** When a tree splits a node, it is only allowed to choose from a random subset of features (columns) rather than evaluating all of them.
-
-* Random forest is highly accurate and immune to overfitting but yet so complicated.
-
-    #### 3. Support Vector Machines (SVMs).
-
-* It separates different classes of data in an N-dimensional space while maximizing the distance between the classes.
-
-    * **Hyperplane: -** This is the decision boundary that divides the data classes. In a 2D space, the hyperplane is a simple line; in a 3D space, it is a 2D plane; and in higher dimensions, it becomes an N-dimensional hyperplane.
-
-    * **Support Vectors: -** These are the data points that lie closest to the hyperplane. They are the most critical points in the dataset because they define the orientation and position of the decision boundary. If you remove these points, the position of the hyperplane changes.
-
-    * **Margin: -** This is the distance between the hyperplane and the nearest data points (the support vectors). SVM aims to achieve a maximum-margin hyperplane, meaning it maximizes this gap to ensure the model generalizes well to new, unseen data.
-
-    #### 4. K-Nearest Neighbours.
-
-    * It assumes that similar data points exist close to one another in a feature space.
-
-    * So it measure the distance between the query point and every stored training example using a chosen distance metric.
-
-    * It identifies the k training examples closest to the query point. And after that it will make a prediction.
-    ![k-nearest neighbour](<../assets/images (1).png>)
-
-    #### 5. Gradient Boosting.
-
-    * It builds a sequential models to fix the errors prior iterations.
-
-    * Basically this builds a strong predictive model by leaving the errors and mistakes(pseudo-residuals) of the previous model.
-
-    ## Unsupervised Learning.
-
-* It is a machine learning method where algorithms discover patterns, structures and identify relationships with unlabeled data or predefined outputs without human intervention.
-
-
-* Unlike supervised learning, in unsupervised learning an algorithm is made to find hidden patterns and relationships based on inherent similarities or even differences.
-
-* The algorithm is given a massive amount of data, without any predefined labels or categories. After that, the algorithm looks for small intricate similarities or hidden patterns within the given set of data so it can match them.
-
-* **There are three algorithms for unsupervised learning.**
- ### 1. Clustering.
-
-* Clustering is a technique in unsupervised learning where that groups unlabeled data to groups based on their similarities.
-
-* Its biggest job is to let us understand a data structure for a later use.
-![clustering](../assets/Clustering_Data.png)
-
-    ### 2. Association Based Learning.
-
-* It is a technique in unsupervised learning that is rule-based, where it finds interesting relationships between large datasets.
-
-* It identifies patterns in-terms of if-then rules, showing how the presence of one implies the presence of the others.
-
-* So, a person is buying shoes, it is highly likely that the person will buy socks too.
-![association based learning](../assets/mmexport1792743999844.jpg)
-
-* The image above shows an example of the application of association based learning in an app. In this case, **Taobao** creates a system that gives the user relevant items based on the one they are interested in.
-* This is how the model is trained it sees there in an interest in a notebook and if there is an interest in the notebook there must be an interest in a pen too.
-
-    ### 3. Dimensionality Reduction.
-
-* It is a process of decreasing the number of variables in a dataset while still retaining the original information. This method avoids redundancy and speedup computation time.
-
-* It is really helpful in spotting suspicious actions like fraud and the similar by spotting the odd one out of a dataset.
-
-* It is also really helpful in customer segmentation, where the algorithm classifies the customer base through their demographics and purchasing habits.
-![why the f is there a pear here?](../assets/lda.jpeg)
-
-* **Unsupervised learning is really useful when it comes to saving time but also really challenging since the model can pickup noises rather than real data from the dataset leading to overfitting.**
-
-# **Chapter 3**
-
-# Machine Learning.
-
-* A simple way to think about AI is as a series of nested or derivative concepts that have emerged over more than 70 years:
-
-* Directly underneath AI, we have machine learning, which involves creating models by training an algorithm to make predictions or decisions based on data. It encompasses a broad range of techniques that enable computers to learn from and make inferences based on data without being explicitly programmed for specific tasks.
-
-* The central premise of machine learning (ML) is that if you optimize a model’s performance on a dataset of tasks that adequately resemble the real-world problems it will be used for—through a process called model training—the model can make accurate predictions on the new data it sees in its ultimate use case.
-
-* Nowadays many AI models are used for extensive kind of things from really useful tasks to weirdly as "companions", this is where ML comes in handy.
-
-* Training itself is simply a means to an end: generalization, the translation of strong performance on training data to useful results in real-world scenarios, is the fundamental goal of machine learning. In essence, a trained model is applying patterns it learned from training data to infer the correct output for a real-world task: the deployment of an AI model is therefore called AI inference.
-
-* **AI Inference: -** Is the operational phase where an AI model processes a new unseen data to generate real time predictions, classifications or texts. This is explained extensively above.
-
-* Machine learning is also associated with several other artificial intelligence subfields: -
-
-    ##                      Deep Learning.
-
-* It is a specialized subset of machine learning that uses multilayered artificial neural networks to automatically learn complex patterns and representations from raw, unstructured data.
-
-* The term **"Deep"** refers to the multitude of hidden layers used, ranging from three to hundreds to thousands that allow computers to solve intricate problems without manual feature engineering.
-
-    ##                      Natural Language Processing.
-
-* Natural language processing is a field of machine learning in which machines learn to understand natural language as spoken and written by humans, instead of the data and numbers normally used to program computers. This allows machines to recognize language, understand it, and respond to it, as well as create new text and translate between languages. Natural language processing enables familiar technology like Chatbots and digital assistants like Siri or Alexa.
-![alexa](../assets/smartspeakers-2048px-echospot.jpg)
-
-    ##                      Neural Network.
-
-* A neural network is a machine learning model that stacks simple "neurons" in layers and learns pattern-recognizing weights and biases from data to map inputs to outputs.
-![neural network](../assets/62dc0501-8dda-4bd7-9ba9-fa1a9b8c7cb4-l.jpg)
-
-* While today’s deep neural networks (DNNs) power systems as complex as transformers and convolution neural networks (CNNs), the origins of neural networks trace back to simple models such as linear regression and how the human brain digests, processes and decides on the information presented to it.
-
-* On a high level, the inspiration for neural networks comes from the biological neurons in the human brain, which communicate through electrical signals.
-
-* A neural network can be understood through a simple example: spam detection. An email is fed into the network, and features such as words or phrases like “prize,” “money,” “dear” or “win” are used as inputs. The early neurons in the network process the importance of each signal, while later layers combine this information into higher-level cues that capture context and tone.
-
-* In essence, the network learns how to transform raw features into meaningful patterns and use them to make predictions. This process is powered by two fundamental concepts: weights and biases.
-
-* **Weights: -** Weights act like dials that control how strongly each input feature influences the decision—a word like “prize” may be given more weight than a common word like “hello.”
-![weights](../assets/0_8whNUtmL6VIueydp.png)
-
-* **Biases: -** These are built-in values that influence the decision threshold allowing a neuron to activate even if the inputs are weak.
-![biases](../assets/68d15da9135586b01fd081ef_ee4f3802.png)
-
-* Together, these model parameters determine how each neuron contributes to the overall computation. By adjusting these values during training, the network gradually learns to make accurate predictions. For example, it will be able to determine if an email is really a phishing email or a legitimate one, that why sometimes even legitimate emails end up the spam or junk folder.
-
-* A neural network is composed of: -
-
-**Input Layer: -** This holds the raw features.
-    
-**Hidden Layers: -** Consists of artificial neurons (or nodes) that transform inputs into new representations. This is where the linear transformation between input and output happens.
-
-**Output Layer: -** After performing the linear transformation in the hidden layer, a final prediction is made.
-
-* A neural network has a "neuron" for each input (each of the pixels of the images) and a neuron for each output (each of the 10 possible digits).
-
-* A basic neural network just connects each input neuron to each output neuron, and so each input effectively votes directly for which output it thinks is right. For recognizing digits, a pixel right in the center being "on" could be a lot of things, but is almost certainly not a 0.
-
-* So, the connection between the pixel and the zero is weighted low, and is weighted something higher for the rest of the outputs.
-
-* The real beauty of machine learning is that we let it figure stuff out and if it correctly guesses or predicts, we give it some kind of reinforcement, slightly increasing those weighted votes, and if it gets it wrong we correct it so it can lower those weighted votes.
-
-* The different thing about Neural Network is, we can actually ramp it up, unlike the other learning approaches, by increasing the number of hidden layers which basically means adding more computing resources to it.
-
-* The downside lies on the complexity of the result they give us, it is a complex combination of numbers which can lead a person to solve a problem they don't understand, with a solution that they don't understand.
-
-*   But for a model to learn from data it need three core steps: -
-
-    ###                     1. Forward Propagation
-
-*   Data flows forward from the input layer, through hidden layers, to the output layer.
-
-*   So first the model performs **Linear Combination**, where each neuron calculates a weighted sums of the inputs and adds the bias.
-
-*   Then it performs **Activation Function**, where a non-linear function like the ReLU, Sigmoid or Tanh are added to the sum to introduce non-linearity and generate the neuron's output (activation).
-
-| ReLu | Sigmoid | Tanh |
-| :--- | :--- | :--- |
-| Outputs the input directly if it is positive, if not the output is zero. | Compresses real valued numbers into probability-like scale between 0 and 1. | Concentrated the value around zero in an shaped curve so it will be easier for weight updates, since the convergence will be around zero. |
-
-* Lastly, it gives us a **Final Output**, where the process repeats again and again until the final layer produces a prediction.
-
-    ###                     2. Loss Calculation.
-
-* This is the stage where error measurement is performed. At this stage the model measures compares its predicted output( let's call it y') to the true target output(y) using a loss function or cost function to quantify its deviation from the true output or how wrong it is.
-
-* The entire training objective is to minimize this loss value.
-
-    ###                     3. Backpropagation.
-
-* At thi stage what happens is backpropagation moves backwards to see how much each weight and bias contributed to the error.
-
-* This pinpoints where it got it wrong so it will be easier to minimize it on the next rodeo.
-
-    ###                     Types Of Neural Networks.
-
-* **Convolutional neural networks (CNNs or convents): -** Designed for grid-like data such as images. CNNs excel at image recognition, computer vision and facial recognition thanks to convolutional filters that detect spatial hierarchies of features. 
-
-* **Recurrent neural networks (RNNs): -** Incorporate feedback loops that allow information to persist across time steps. RNNs are well-suited for speech recognition, time series forecasting and sequential data. 
-
-* **Transformers: -** A modern architecture that replaced RNNs for many sequence tasks. Transformers leverage attention mechanisms to capture dependencies in natural language processing (NLP) and power state-of-the-art models like GPT. 
-
-* Regardless of architecture, all of the above rely on core principles: - *Artificial Neurons, nonlinear activations and optimization algorithms.*
-
-##                          How Deep Learning Works.
-
-* We have see the Artificial Neural Networks(ANNs) above but lets expand on the others too: -
-
-* **Hierarchial Feature Learning: -** The early layers detect the smaller details like edges and pixels, the middle layers combine those to make shapes or textures, and deep layers recognize high-level concepts like faces and objects.
-
-* As we mentioned above models also train via backpropagation which is really useful in detecting mistakes by literally back-tracking and trying to pinpoint them.
-
-* But one of teach and money savy operation is: - **Hardware Acceleration,** it is basically using massive amounts of specialized GPUs and processors to perform tasks that are repetitive and making the process of the neural network faster than standard CPUs.
-
-* This process is really important in speeding up processes like forward propagation, loss calculation and backproagation since they need to be done million, if not billions of times.
-
-
-* Now lets get to the fun part, have you ever imagined how an AI models approaches human intelligence. It is all about mimicking the human brain but not about replicating it, so there must be a way or two or even three to mimic human intelligence, however great it is. The next part walks us through one of the approaches a model mimic human intelligence.
-
-# **Chapter 4**
-
-# Connectionist AI: Learning Patterns from Examples
-
-
-**Where this chapter fits.** In the Algorithms and Data Structures (DSA) chapter we learned how to **organize** case information and **search** it efficiently. This chapter asks a different question: what happens when a computer **finds a pattern** in that information, and how should an analyst treat the result?
+**Where this chapter fits.** In the data structures and algorithms material, we saw how to **organize** records and **search** or traverse them efficiently. This chapter asks a different question: what happens when a computer **learns a pattern** from examples to make a prediction, and how should a human analyst treat that output?
 
 > **Central question:** How can analysts organize case information, search it efficiently, and assess patterns identified by AI without mistaking predictions for verified evidence?
-
----
 
 ## Contents
 
@@ -404,360 +328,323 @@ In a fictional FBI field office, an analyst receives an AI-prioritized image lis
 
 Imagine a fictional case called **Harbor-17**. Analysts have collected 40,000 photographs from roadside cameras near an invented warehouse district. Someone has asked: *"Which of these images show a truck?"*
 
-In the DSA chapter, we would first organize the images, for example by storing each record in a hash table keyed by image ID so that any one image can be found quickly. But organizing 40,000 images does not tell us what is in them. Reviewing all 40,000 manually would be slow, so a classifier could help **prioritize** images for human examination.
+Using data structures like a hash table keyed by image ID helps organize and retrieve records quickly once you know which ID you want. But organizing 40,000 images does not tell us what is inside each photo. Reviewing all 40,000 by hand would be slow, so a classifier could help **prioritize** images for human review.
 
-One option is to write rules by hand: *"If the vehicle is longer than 6 metres and has a boxy rear, call it a truck."* This works for some vehicles and fails for others. Pickup trucks are short, and delivery vans are boxy. Real vehicles keep breaking our rules.
+One option is to write fixed rules by hand: *"If the vehicle is longer than 6 meters and has a boxy rear, call it a truck."* That works for some vehicles and misses others—pickup trucks can be short, and delivery vans can have boxy rears. Real-world vehicles often break simple hand-written rules.
 
-Another option is to train a computer on many images labeled **"truck"** or **"not truck"** and let it **learn useful patterns from examples**, rather than specifying every decision rule by hand. This is the idea behind **connectionist AI**.
+Another option is to train a model on many examples labeled **"truck"** or **"not truck"** so it **learns patterns from examples** rather than relying solely on hand-crafted rules. That is the core idea of **connectionist AI**.
 
-This approach is powerful, but it can be oversold. A program that says **"truck, confidence 0.88"** has produced a prediction, not a fact. The rest of this chapter explains how such predictions are produced, why they can be wrong, and why a human must verify them.
+Even when a model works well, its output is a prediction—not established proof. A result like **"truck, score 0.88"** is a signal to investigate, not a verified fact. The rest of this chapter shows how neural predictions are computed, where errors come from, and why human verification is essential.
 
-**Learning goals.** After this chapter you should be able to explain:
+**Learning goals.** After this chapter, you should be able to explain:
 
 - What connectionist AI is and how it differs from fixed-rule programs
-- How artificial neurons and layers produce a prediction, including one small calculation
+- How artificial neurons and layers produce a prediction, including a small calculation
 - The difference between training and inference
 - How arrays and matrices store inputs and weights
-- What false positives and false negatives are, and how poor training data causes errors
-- Why a prediction is a lead to be checked, never established evidence
+- What false positives and false negatives are, and how unrepresentative training data causes errors
+- Why a model prediction is a lead to check, not verified evidence
 
 ---
 
 ## 2. What Is Connectionist AI?
 
-**Connectionist AI** is an approach in which a system learns useful patterns using many simple numerical units, called **artificial neurons**, that are connected together. Much of what the system learns is represented by numerical **weights** and other parameters, rather than a complete set of hand-written classification rules.
+**Connectionist AI** is an approach in which a system learns patterns using many simple numerical units—called **artificial neurons**—connected in networks. Much of what the model learns is stored in numerical **weights** and other parameters rather than explicit if-then rules written by hand.
 
-The approach is **inspired** by the brain, in which many simple cells pass signals to one another. It is only loosely inspired. An artificial neuron is a small piece of arithmetic, not a model of a living cell (see Section 3).
+The approach is **loosely inspired** by biological neural networks, where connected cells pass signals. In practice, an artificial neuron is a mathematical function applied to numbers, not a biological cell.
 
-### Fixed rules versus learned patterns
+### Fixed Rules Versus Learned Patterns
 
-| Aspect | **Fixed-rule program** | **Connectionist (neural network) program** |
-|---|---|---|
-| Where the decision criteria come from | A programmer specifies the rules | The network adjusts parameters using examples during training |
-| Harbor-17 example | `if length > 6 m and boxy_rear: "truck"` | A network trained on thousands of labeled images |
-| Strength | Easy to read and explain | Can capture patterns too complicated to write as rules |
-| Limitation | Can fail on cases the author did not foresee | Can be hard to interpret and can fail on data unlike its training examples |
+| Aspect | Fixed-Rule Program | Connectionist (Neural Network) Program |
+| --- | --- | --- |
+| Where decision rules come from | Explicitly written by a programmer | Learned as parameter values from training examples |
+| Harbor-17 example | `if length > 6 m and boxy_rear: "truck"` | A model trained on labeled vehicle examples |
+| Strength | Transparent and easy to trace step by step | Can capture complex patterns hard to write as explicit rules |
+| Limitation | Breaks on edge cases the author did not code for | Can be hard to interpret and may fail on data unlike its training set |
 
-### A neural network still uses algorithms
+### Neural Networks Still Rely on Algorithms
 
-Do not think of a neural network as magic. Strictly speaking, the **neural network is a model**; algorithms are the procedures used to train it and calculate its outputs. Those procedures follow defined steps: multiply, add, apply an activation function, and pass values onward. A programmer specifies the model design and computation steps, while training determines many of the numerical **parameters** (such as weights).
+A neural network is not magic. Formally, the **neural network is a model** (a parameterized mathematical structure), while **algorithms** are the procedures used to train its parameters and compute predictions. Programmers define the architecture and training/inference algorithms, and training adjusts numerical parameters such as weights.
 
-> **Check yourself.** A colleague says, **"Neural networks do not use algorithms because they learn their own rules."**
-> **Answer:** Incorrect. Algorithms perform training and prediction. The network learns numerical parameter values through training; it does not invent its own computing instructions.
+> **Check yourself.** A colleague says, *"Neural networks do not use algorithms because they learn their own rules."*  
+> **Answer:** Incorrect. Algorithms run the training updates and forward calculations. Training learns parameter values within a defined model and algorithm; it does not replace programmed computation.
 
 ---
 
 ## 3. Artificial Neurons
 
-### The parts of a neuron
+### Parts of an Artificial Neuron
 
-An **artificial neuron** takes in numbers, combines them, and produces one number. Its parts are:
+An **artificial neuron** takes numerical inputs, combines them, and produces an output value:
 
-- **Input / feature:** a number describing something about the example. For a vehicle image, a feature might be "how box-shaped is the rear? (0 to 1)". We use two made-up, pre-measured features for easy arithmetic; practical image models can also learn useful features from pixel data.
-- **Weight:** a number controlling how much an input contributes. In our simple yes/no neuron, a positive weight **tends to push the output toward 1** when its input is positive (with other values held fixed), while a negative weight tends to push against that outcome.
-- **Weighted sum:** multiply each input by its weight and add the results.
-- **Activation:** a simple rule that turns the weighted sum into the neuron's **output**. Here we use a **threshold**: output 1 if the sum reaches the threshold, otherwise 0.
+- **Input / Feature:** A numerical value describing an aspect of the example (for instance, a score from $0$ to $1$ for how boxy the rear of a vehicle looks). Here we use two pre-computed toy features for simple arithmetic; real vision models learn features from raw pixel data.
+- **Weight:** A number controlling how much an input influences the neuron's combined value. In a simple threshold setup, a larger positive weight pushes the combined value higher when the input is positive, while a negative weight lowers it.
+- **Weighted Sum:** The sum obtained by multiplying each input by its corresponding weight and adding the products together.
+- **Activation:** A rule or function that converts the weighted sum into the neuron's output. In this toy example, we use a step **threshold**: output $1$ if the weighted sum is at least the threshold, and $0$ otherwise.
 
-### A worked example
+### Worked Example: Single Threshold Neuron
 
-A single neuron decides "truck-like (1) or not truck-like (0)". It has two inputs:
+Suppose a single neuron outputs $1$ ("truck-like") or $0$ ("not truck-like") using two inputs:
 
-- `x1` = box-shaped rear score (0 to 1)
-- `x2` = relative size score (0 to 1)
+- $x_1$ = boxy-rear score ($0$ to $1$)
+- $x_2$ = relative size score ($0$ to $1$)
 
-The weights are `w1 = 2` and `w2 = 1`, and the threshold is `1.5`. (All numbers are invented.)
+Suppose the weights are $w_1 = 2$ and $w_2 = 1$, and the threshold is $1.5$ (all toy values for illustration).
 
-**Image A:** `x1 = 0.8`, `x2 = 0.6`
+**Image A:** $x_1 = 0.8$, $x_2 = 0.6$
 
-```text
-weighted sum = (2 x 0.8) + (1 x 0.6) = 1.6 + 0.6 = 2.2
-2.2 >= 1.5  ->  output 1 ("truck-like")
-```
+$$\text{weighted sum} = (2 \times 0.8) + (1 \times 0.6) = 1.6 + 0.6 = 2.2$$
 
-**Image B:** `x1 = 0.2`, `x2 = 0.3`
+Since $2.2 \ge 1.5$, the neuron outputs **$1$ ("truck-like")**.
 
-```text
-weighted sum = (2 x 0.2) + (1 x 0.3) = 0.4 + 0.3 = 0.7
-0.7 < 1.5   ->  output 0 ("not truck-like")
-```
+**Image B:** $x_1 = 0.2$, $x_2 = 0.3$
 
-The neuron gave more influence to the boxy-rear feature (weight 2) than to size (weight 1). Changing the weights changes the behavior, and as we will see, *learning means finding good weights*.
+$$\text{weighted sum} = (2 \times 0.2) + (1 \times 0.3) = 0.4 + 0.3 = 0.7$$
 
-![one artificial neuron](../assets/Threshold%20Neuron%20Truck%20Classification.png)
+Since $0.7 < 1.5$, the neuron outputs **$0$ ("not truck-like")**.
 
-### A note on bias
+Here, $x_1$ has a higher weight ($2$) than $x_2$ ($1$), so boxiness has a stronger effect on the weighted sum. Changing weights changes outputs—which is why *learning* in a neural network centers on finding effective weights.
 
-Many descriptions rewrite the threshold as an extra number called the **bias parameter**: "add the bias to the sum, then check whether the result is above 0". Our threshold of `1.5` is equivalent to a bias of `-1.5` when the rule is **output 1 if `weighted sum + bias >= 0`**. Keep this in mind, because in Section 7 we meet a completely different use of the word **"bias"**.
+![Single artificial neuron threshold example](../assets/Threshold%20Neuron%20Truck%20Classification.png)
 
-### Neuron versus biological neuron
+### Note on Bias vs. Data Bias
 
-A **biological neuron** is a living cell with chemistry and structure far richer than a weighted sum. The artificial neuron borrows one *idea* (many signals combine, and the result is passed on) and turns it into arithmetic. Calling it "a tiny brain cell" is a metaphor, not a description.
+Some textbooks write the threshold condition as $\text{weighted sum} + \text{bias} \ge 0$. A threshold of $1.5$ is mathematically equivalent to a bias parameter of $-1.5$ under that rule. Note that this **bias parameter** is an arithmetic term inside a neuron—different from **bias in training data** (skewed or unrepresentative data), which we discuss in Section 7.
 
-![neuron vs bio neuron](../assets/1SgJPlfKHwL-qis-aL19Fyg.png)
+### Artificial Neuron vs. Biological Neuron
 
-> **Check yourself.** In the example, what happens to Image A's output if `w1` is changed from 2 to 0.5?
-> **Answer:** The sum becomes (0.5 x 0.8) + (1 x 0.6) = 1.0, which is below 1.5, so the output becomes 0. A weight change flipped the decision.
+A biological neuron is a complex living cell with biochemical and structural processes far richer than basic arithmetic. An artificial neuron borrows the high-level intuition of combining multiple inputs to produce an output, not a literal simulation of a living cell.
+
+![Artificial neuron versus biological neuron](../assets/1SgJPlfKHwL-qis-aL19Fyg.png)
+
+> **Check yourself.** In the example above, if $w_1$ changes from $2$ to $0.5$ while $w_2 = 1$ and the threshold stays $1.5$, what happens to Image A ($x_1 = 0.8, x_2 = 0.6$)?  
+> **Answer:** The weighted sum becomes $(0.5 \times 0.8) + (1 \times 0.6) = 0.4 + 0.6 = 1.0$. Since $1.0 < 1.5$, the output changes from $1$ to $0$.
 
 ---
 
 ## 4. Neural Network Structure
 
-One neuron can only make simple decisions. A **neural network** connects many neurons in **layers**:
+A single neuron has limited decision power. A **neural network** organizes many neurons into **layers**:
 
-- **Input layer:** receives the numbers describing the example and passes them into the model. In our simple diagram, it does not perform a weighted-neuron calculation.
-- **Hidden layer(s):** neurons that take the previous layer's outputs as their inputs. They are "hidden" because they are neither the data we supply nor the answer we read.
-- **Output layer:** produces the final prediction.
+- **Input Layer:** Receives the input numbers for an example and passes them forward.
+- **Hidden Layer(s):** Intermediate layers of neurons between the input and output layers. They are called "hidden" because they are internal calculations rather than raw inputs or final outputs.
+- **Output Layer:** Produces the network's final output.
 
-Information flows in one direction, from input to output, which is called a **forward pass**.
+Passing data from the input layer through hidden layers to the output layer is called a **forward pass**.
 
-### A small illustrative network
+### Worked Example: Small Two-Hidden-Neuron Network
 
-We reuse Image A (`x1 = 0.8`, `x2 = 0.6`) and add a hidden layer of two neurons and one output neuron. The labels are invented for teaching.
+Let us test Image A ($x_1 = 0.8, x_2 = 0.6$) on a small network with two hidden neurons and one output neuron. The descriptive names below are purely teaching labels for this toy example.
 
-| Neuron | Role (invented) | Weights | Threshold | Weighted sum | Output |
-|---|---|---|---|---|---|
-| Hidden A | "weighted boxiness-and-size signal" | 2, 1 | 1.5 | 2.2 | 1 |
-| Hidden B | "boxiness-minus-size signal" | 1, -1 | 0.5 | 0.8 - 0.6 = 0.2 | 0 |
-| Output | "truck" | 1, -1 | 0.5 | (1 x 1) + (-1 x 0) = 1 | 1 |
+| Neuron | Teaching Role Label | Weights | Threshold | Weighted Sum | Output |
+| --- | --- | --- | --- | --- | --- |
+| Hidden A | Boxiness-and-size weighted signal | $2, 1$ | $1.5$ | $(2 \times 0.8) + (1 \times 0.6) = 2.2$ | $1$ |
+| Hidden B | Boxiness-minus-size signal | $1, -1$ | $0.5$ | $(1 \times 0.8) - (1 \times 0.6) = 0.2$ | $0$ |
+| Output | Combined truck decision | $1, -1$ | $0.5$ | $(1 \times 1) + (-1 \times 0) = 1.0$ | $1$ |
 
-The output neuron receives the **outputs of the hidden neurons**, not the original input numbers directly. For Image A, Hidden A outputs 1 and Hidden B outputs 0, so the final output is 1 ("truck-like"). Importantly, **Hidden A is not an exact "large and boxy" rule**: its first input alone can be high enough to pass the threshold. Its descriptive label is a teaching aid, not a claim about a precise logical condition.
+The output neuron takes the outputs of Hidden A and Hidden B as its inputs. For Image A, Hidden A outputs $1$ and Hidden B outputs $0$, giving a weighted sum of $1.0 \ge 0.5$ at the output neuron, so the final output is **$1$ ("truck-like")**.
 
-![two hidden neuron network](../assets/3b09a48e222fd65457006931b5a771aa487ffb09d42d6a015b026cf9342c4539.png)
+![Two-hidden-neuron network diagram](../assets/3b09a48e222fd65457006931b5a771aa487ffb09d42d6a015b026cf9342c4539.png)
 
-### A second forward pass: when both hidden neurons activate
+### Second Forward Pass: When Both Hidden Neurons Activate
 
-Consider **Image C**, with invented features `x1 = 0.8` and `x2 = 0.2`. Keep exactly the same weights and thresholds.
+Now test **Image C** with toy features $x_1 = 0.8$ and $x_2 = 0.2$, keeping the exact same weights and thresholds:
 
-| Stage | Simple arithmetic | Output |
-|---|---|---|
-| Hidden A | `(2 × 0.8) + (1 × 0.2) = 1.8`, reaching `1.5` | `1` |
-| Hidden B | `(1 × 0.8) + (-1 × 0.2) = 0.6`, reaching `0.5` | `1` |
-| Output neuron | `(1 × 1) + (-1 × 1) = 0`, below `0.5` | `0` ("not truck-like") |
+| Stage | Calculation | Output |
+| --- | --- | --- |
+| Hidden A | $(2 \times 0.8) + (1 \times 0.2) = 1.8 \ge 1.5$ | $1$ |
+| Hidden B | $(1 \times 0.8) - (1 \times 0.2) = 0.6 \ge 0.5$ | $1$ |
+| Output neuron | $(1 \times 1) + (-1 \times 1) = 0.0 < 0.5$ | $0$ ("not truck-like") |
 
-Both hidden neurons now output `1`. The output neuron's negative weight for Hidden B **counteracts** Hidden A, changing the final prediction from Image A's `1` to Image C's `0`. This is a teaching-only example, not a reliable vehicle classifier: it simply demonstrates why the output layer needs information from **both** hidden neurons.
+Here both hidden neurons output $1$, and the negative weight ($-1$) on Hidden B's output pulls the output neuron's sum down to $0.0 < 0.5$, producing $0$. This toy example illustrates how multiple units and weights interact—it is not a real-world vehicle classifier.
 
-### From toy 0/1 outputs to real-valued scores
+### Binary Outputs vs. Continuous Scores
 
-Our hand-calculated neurons use a **hard threshold** and output only 0 or 1. Many practical classifiers instead produce a **numerical score** from which a predicted label can be chosen. The scores such as `0.88` in Activity B are invented outputs from a different, more realistic style of classifier—not numbers produced by our toy threshold network. A score is not automatically a trustworthy probability (see Section 7).
+Our toy neurons use a hard threshold to output $0$ or $1$. Many practical classifiers instead output continuous scores (such as probabilities or logits) before applying a decision rule. A score like `0.88` in Activity B comes from a score-producing classifier and is not automatically a calibrated real-world probability.
 
-### Why layers help, and what they do not promise
+### Why Layers Matter (and What They Don't Guarantee)
 
-**Layers** allow the network to build **combinations** of features. Hidden A gives more weight to boxiness than size; the output layer combines the hidden neurons' results. In real networks, hidden neurons usually do not have tidy, human-readable meanings like the simplified labels above. We invented those names to make the arithmetic understandable. What a real network learns must be investigated, not assumed.
+Hidden layers let a network combine features in stages. However, in real neural networks, individual hidden neurons rarely correspond to neat, human-named concepts like the toy labels above; what a trained network actually relies on requires empirical testing and evaluation.
 
-> **Check yourself.** Which layer's output do we read as the network's prediction?
+> **Check yourself.** Which layer produces the network's final prediction?  
 > **Answer:** The output layer.
 
 ---
 
 ## 5. Training Versus Inference
 
-**Training** and **inference** are two distinct activities. Understanding which one changes the model is essential.
+Distinguishing **training** from **inference** helps clarify when a model's parameters change and when they stay fixed.
 
-### Training: learning the weights
+### Training: Adjusting Parameters from Examples
 
-In our **supervised learning** example, **training** means adjusting model parameters using **labeled examples**. A **labeled example** pairs an input with a reference answer, often supplied by a human reviewer. In Harbor-17, that is an image or its numerical features paired with "truck" or "not truck". Other types of machine learning exist, but supervised classification is our focus.
+In **supervised learning**, **training** adjusts model parameters (such as weights) using **labeled examples**—inputs paired with reference labels (such as "truck" or "not truck").
 
-![training learning with weights](../assets/Supervised%20Learning%20Infographic.png)
+![Supervised learning training overview](../assets/Supervised%20Learning%20Infographic.png)
 
-The main idea is a repeating loop:
+A basic training loop follows four steps:
 
-1. **Predict:** Feed a labeled training example into the network and get its current guess.
-2. **Compare:** Check the guess against the example's reference label.
-3. **Adjust:** Use that error as feedback to change the weights in an attempt to improve future predictions.
-4. **Repeat:** Practice on many examples, not just one image.
+1. **Predict:** Pass a training example through the model to get a prediction.
+2. **Compare:** Compare the prediction against the reference label to measure error.
+3. **Adjust:** Update model parameters using feedback from the error to reduce mistakes.
+4. **Repeat:** Iterate across many examples and passes.
 
-**Remember:** Training aims to improve performance across different examples. Correcting one prediction does not guarantee improvement on every other image.
+Updating weights to fix one example can sometimes worsen another example, which is why models train across diverse examples and check overall performance.
 
+#### Toy Weight-Update Illustration
 
-Return to our one neuron (`w1 = 2`, `w2 = 1`, threshold `1.5`). A fictional delivery van has features `x1 = 0.9`, `x2 = 0.4` and reference label **0 (not truck)**.
+Take our single neuron ($w_1 = 2$, $w_2 = 1$, threshold $1.5$) on a toy delivery-van example with $x_1 = 0.9$, $x_2 = 0.4$, and reference label **$0$ ("not truck")**:
 
-```text
-Predict: (2 × 0.9) + (1 × 0.4) = 2.2 -> output 1 ("truck")
-Compare: predicted 1, reference label 0 -> error
-```
+$$\text{weighted sum} = (2 \times 0.9) + (1 \times 0.4) = 1.8 + 0.4 = 2.2 \ge 1.5 \rightarrow \text{predicted } 1$$
 
-For this **toy perceptron-style example only**, define `error = predicted label - correct label` and use:
+Using a simple toy perceptron-style rule where $\text{error} = \text{predicted} - \text{target} = 1 - 0 = 1$ and learning rate $\eta = 1$:
 
-`new weight = old weight - (adjustment size × error × input)`
+$$w_{\text{new}} = w_{\text{old}} - \eta \cdot \text{error} \cdot x$$
 
-With adjustment size `1` and error `1`:
+$$w_{1,\text{new}} = 2 - (1 \times 1 \times 0.9) = 1.1$$
 
-```text
-new w1 = 2 - (1 × 1 × 0.9) = 1.1
-new w2 = 1 - (1 × 1 × 0.4) = 0.6
-Re-check: (1.1 × 0.9) + (0.6 × 0.4) = 1.23 < 1.5
-New output: 0 ("not truck")
-```
+$$w_{2,\text{new}} = 1 - (1 \times 1 \times 0.4) = 0.6$$
 
-That change fixes the van example. But if Image A is truly a truck, its new sum is `(1.1 × 0.8) + (0.6 × 0.6) = 1.24`, below the threshold. The model now misses Image A. Fixing one example can create another error. Real multilayer networks use more sophisticated learning methods; this optional calculation is only a simple illustration of feedback and adjustment.
+Re-checking the van example: $(1.1 \times 0.9) + (0.6 \times 0.4) = 0.99 + 0.24 = 1.23 < 1.5 \rightarrow 0$. However, if we then re-test Image A ($x_1 = 0.8, x_2 = 0.6$), its sum becomes $(1.1 \times 0.8) + (0.6 \times 0.6) = 0.88 + 0.36 = 1.24 < 1.5$, flipping Image A to $0$. Real deep networks use gradient-based optimization over mini-batches rather than single-step hand updates.
 
+![Training feedback loop diagram](../assets/5f4453abc19d0783adc4968c1c47158f2546268f145001e51b00fd1e17cdb48d.png)
 
-![training loop](../assets/5f4453abc19d0783adc4968c1c47158f2546268f145001e51b00fd1e17cdb48d.png)
+### Inference: Applying Fixed Parameters to New Inputs
 
-### Inference: using the learned weights
+**Inference** uses *already trained* parameters to generate predictions on **new inputs**. During standard inference, reference labels are not required and model weights are not updated.
 
-**Inference** means using *already trained* parameters to predict on **new inputs**. The model does not need a reference label to make a prediction, and its weights are not updated during ordinary inference.
+Suppose a trained neuron has weights $w_1 = 1.8$ and $w_2 = 1.2$ and threshold $1.5$, and a new image arrives with $x_1 = 0.7$ and $x_2 = 0.9$:
 
-Suppose training ended with `w1 = 1.8`, `w2 = 1.2` (invented). A new Harbor-17 image arrives with `x1 = 0.7`, `x2 = 0.9`:
+$$\text{weighted sum} = (1.8 \times 0.7) + (1.2 \times 0.9) = 1.26 + 1.08 = 2.34 \ge 1.5 \rightarrow 1$$
 
-```text
-(1.8 x 0.7) + (1.2 x 0.9) = 1.26 + 1.08 = 2.34  ->  2.34 >= 1.5  ->  output 1 ("truck")
-```
+### Training vs. Inference Comparison
 
-The network never learned the right answer for this image. It is applying patterns learned from *other* images.
+| Aspect | Training | Inference |
+| --- | --- | --- |
+| Goal | Learn effective parameter values | Make predictions on new inputs using learned parameters |
+| Inputs / labels | Uses training data (with labels in supervised learning) | Takes new inputs; labels not needed for prediction |
+| Parameter updates | Yes (weights/biases are updated) | No (parameters remain fixed during standard inference) |
+| Harbor-17 analogy | Learning patterns from a labeled training set | Scoring new incoming camera images |
+| Compute profile | Typically heavier and slower | Typically faster per example |
 
-### Comparison
+### Evaluating Generalization and Overfitting
 
-| Aspect | **Training** | **Inference** |
-|---|---|---|
-| Purpose | Find good weights | Use the weights to make a prediction |
-| Data needed | Training examples with reference labels in this supervised example | Inputs to classify; labels are not needed to produce predictions |
-| Are weights changed? | Yes, as training proceeds | No, during ordinary inference |
-| Harbor-17 example | Learn from 5,000 analyst-labeled images | Classify the other 35,000 images |
-| Cost | Usually the slow, expensive stage | Usually fast |
+A model that memorizes training examples without performing well on unseen data suffers from **overfitting**. To test **generalization**, we evaluate the model on **held-out examples** not used to update weights—ideally covering varied real-world conditions (such as different lighting or angles). Small toy tables like Activity B are teaching exercises, not full benchmarks of real-world reliability.
 
-### Checking whether training worked
+> **Check yourself.** Why isn't testing a classifier only on its training images enough?  
+> **Answer:** A model can fit quirks of the training examples and fail on new inputs. Held-out data helps test whether it generalizes.
 
-The aim of training is not simply to remember the images already seen, but to **generalize:** make useful predictions on new images. A model may perform well on its training examples and still fail on unfamiliar ones; this is one form of **overfitting**.
+> **Misconception:** *"The neural network keeps updating its weights every time I run a prediction on a new image."*  
+> **Reality:** Standard inference uses fixed weights. Changing weights requires a separate training or fine-tuning process.
 
-To check performance, keep some **held-out examples** out of the weight-adjustment process and evaluate the trained model on them. In our fictional case, images from different lighting conditions and camera angles help test whether a daytime-only training set will transfer to new conditions. The eight-image table in Activity B is a **teaching exercise**, not enough evidence to estimate how well a real classifier would perform across thousands of new images.
-
-> **Check yourself.** Why is checking a model only on the pictures it trained on insufficient?  
-> **Answer:** It may have learned patterns specific to those examples that do not hold for new images. Independent examples reveal whether it generalizes.
-
-### Common misconception
-
-> **Misconception:** "The network keeps learning every time I give it a new image."
-> **Reality:** In ordinary inference, the parameters stay fixed. Updating them requires a separate learning or retraining process.
-
-> **Check yourself.** An analyst feeds an unlabeled image into a finished classifier and gets "truck". Was this training or inference?
-> **Answer:** Inference. There was no label, and no weights changed.
+> **Check yourself.** An analyst runs a finished classifier on an unlabeled photo and gets a prediction. Is that training or inference?  
+> **Answer:** Inference—no label is used and no weights are updated.
 
 ---
 
 ## 6. How Data Structures Connect to Neural Networks
 
-**Neural networks** run on numbers, and DSA gives us ways to store and move numbers.
+Neural networks operate on numbers, and data structures provide organized ways to store and access those numbers.
 
-### Arrays and matrices
+### Arrays and Matrices
 
-- An **array** is an ordered list of values. The feature list `[0.8, 0.6]` is an array.
-- A **matrix** is a grid of values arranged in rows and columns. A tiny gray-scale image *is* a matrix, because each cell holds a brightness number.
-
-```text
-A 3x3 gray-scale image (invented brightness values, 0 = black, 255 = white)
-
-  [  12  200  198 ]
-  [  15  210  205 ]    -> can be "flattened" into an array of 9 numbers
-  [  10   14   11 ]       [12, 200, 198, 15, 210, 205, 10, 14, 11]
-```
-
-### Keeping the input sizes consistent
-
-The **nine numbers** in the 3-by-3 pixel example above illustrate one way to represent a tiny image. Our earlier neuron calculation uses a different, simplified representation: **two pre-measured features**—boxiness (`0.8`) and relative size (`0.6`). The chapter assumes those two feature scores have already been provided; it does not teach an image-processing method for extracting them from pixels.
-
-Network weights can be stored in a **matrix**. In our two-feature example, the hidden layer has two neurons, each with two incoming weights, so the weights form a **2-by-2 matrix**:
+- An **array** is an ordered sequence of elements, such as a feature vector $[0.8, 0.6]$.
+- A **matrix** is a two-dimensional grid of values arranged in rows and columns. A small grayscale image can be viewed as a grid of pixel intensity values (for example, $0$ to $255$) or flattened into a one-dimensional array.
 
 ```text
-Two input features:                 [0.8, 0.6]     (2 values)
+3x3 grayscale example (0 = black, 255 = white):
 
-Weights for two hidden neurons:    [ 2,  1 ]      (2 rows x 2 columns)
-                                   [ 1, -1 ]
-
-Hidden A sum: (2 x 0.8) + (1 x 0.6)  = 2.2
-Hidden B sum: (1 x 0.8) - (1 x 0.6)  = 0.2
-                                     [2.2, 0.2]  (2 sums)
+  [ 12  200  198 ]
+  [ 15  210  205 ]   -> flattened array: [12, 200, 198, 15, 210, 205, 10, 14, 11]
+  [ 10   14   11 ]
 ```
 
-**Why sizes matter:** Each neuron needs one weight per input. A model taking the **nine pixel values directly** would need **nine weights per neuron**, not two; two such neurons would use a 2-by-9 weight matrix. Our 2-by-2 example only applies *after* we switch to the two-feature representation. That distinction keeps the arithmetic honest without requiring advanced matrix algebra.
+### Matching Input Dimensions and Weight Shapes
 
-Doing these weighted sums in an organized group is one reason arrays and matrices are useful. Practical neural networks can store very large numbers of parameters in multidimensional arrays.
+When a model takes two pre-measured features $[0.8, 0.6]$ into two hidden neurons with weights $[2, 1]$ and $[1, -1]$, we can organize the two weight vectors into a $2 \times 2$ matrix:
 
+$$\text{Input vector: } \begin{bmatrix} 0.8 & 0.6 \end{bmatrix}, \quad \text{Weights: } \begin{bmatrix} 2 & 1 \\ 1 & -1 \end{bmatrix}$$
 
-![pixel values and feature arrays](../assets/ba8c24c1feec2e64cee5977ce00316c5d4af54ba9c7f17b4a94bba8c52d767a7.png)
+- Hidden A weighted sum: $(2 \times 0.8) + (1 \times 0.6) = 2.2$
+- Hidden B weighted sum: $(1 \times 0.8) + (-1 \times 0.6) = 0.2$
 
-### What the earlier DSA tools do and do not do
+If a neuron instead took $9$ raw pixel values directly as inputs, it would need $9$ weights per neuron (a $2 \times 9$ weight matrix for two neurons). Dimensions must align so each input matches its corresponding weight.
 
-> *Cross-reference note for editors: align the wording below with the final DSA chapter headings.*
+![Pixel values and feature arrays](../assets/ba8c24c1feec2e64cee5977ce00316c5d4af54ba9c7f17b4a94bba8c52d767a7.png)
 
-| DSA tool | Useful in a Harbor-17 workflow for... | Does it classify images? |
-|---|---|---|
-| **Arrays / matrices** | Storing pixel values, feature lists, weights | Supplies the numbers the network computes on |
-| **Hash table** | Retrieving an image record by its ID, or looking up a label | **No** |
-| **Graph** | Showing relationships, such as which cameras, locations and images are linked | **No** |
-| **BFS / DFS** | Exploring that graph, e.g., finding images connected to a location | **No** |
+### How Data Structures and Algorithms Fit Alongside AI
 
-A hash table can retrieve a record such as **V-02** quickly by exact ID. The **neural network**, rather than the hash table, performs the image classification in our example. Other classification methods exist, but the distinction is the same: retrieving a record is not the same as interpreting its visual content. **Fictional analyst workflow:** **organize → search → predict → verify.** Each step answers a different question; none turns a model score into proof.
+| Tool / Concept | Role in a Workflow | Does It Classify Image Content? |
+| --- | --- | --- |
+| **Arrays / matrices** | Storing feature vectors, pixel grids, and weight parameters | Stores the numerical data computed by the model |
+| **Hash table** | Fast lookup of records by key (such as image ID) | No (retrieves records by key, does not interpret images) |
+| **Graph** | Representing entities and links (such as cameras, locations, or events) | No |
+| **BFS / DFS** | Traversing connected nodes/edges in a graph | No |
 
-### Worked connection: one image through the whole workflow
+In a typical data pipeline, you might **organize** records, **search/retrieve** or traverse them, **predict** patterns with a trained model, and **verify** findings independently. Each step has a distinct purpose.
 
-Follow a fictional record called **D-01** through the system. This short example combines the DSA and Connectionist AI ideas without claiming that one piece of software does every job.
+### End-to-End Toy Workflow Example (Record `D-01`)
 
-| Step | What happens | Relevant idea |
-|---|---|---|
-| 1. Retrieve | Look up image ID `D-01` in the record system. | Hash table: exact-key retrieval |
-| 2. Represent | Supply two invented features: `[0.8, 0.6]`. | Array: ordered numerical inputs |
-| 3. Calculate | Hidden-neuron sums become `2.2` and `0.2`, giving outputs `1` and `0`. | Weights, activation and hidden layers |
-| 4. Predict | The final neuron produces `1` ("truck-like"). | Inference with fixed parameters |
-| 5. Verify | A fictional reviewer checks the source image and independently records the category. | Model output is not proof |
+| Step | Action | Key Concept |
+| --- | --- | --- |
+| 1. Retrieve | Look up record `D-01` by ID | Hash table lookup |
+| 2. Represent | Extract/supply features `[0.8, 0.6]` | Array / feature vector |
+| 3. Compute | Calculate hidden sums ($2.2$ and $0.2$) and activations ($1$ and $0$) | Weights, activation, and layers |
+| 4. Predict | Output layer produces `1` ("truck-like") | Inference with fixed weights |
+| 5. Verify | Human reviewer inspects the source image and context | Independent verification |
 
-The toy network in this table produces a binary `0` or `1`. It **does not** produce the separate, fictional confidence scores used in Activity B.
-
-> **Check yourself.** Can BFS tell us whether a photo contains a truck?
-> **Answer:** No. BFS explores connected data. It can help find *which* images to examine, but it does not interpret image content.
+> **Check yourself.** Can Breadth-First Search (BFS) determine whether an image shows a truck?  
+> **Answer:** No. BFS traverses graph connections; it does not analyze visual pixels to classify objects.
 
 ---
 
 ## 7. Prediction Errors and Limitations
 
-A classifier makes two kinds of mistakes. Treat "truck" as the **positive** answer:
+For a binary classifier where "truck" is the **positive** class and "not truck" is the **negative** class, predictions fall into four outcomes:
 
-| | **Actually a truck** | **Actually not a truck** |
-|---|---|---|
-| **Predicted truck** | Correct (true positive) | **False positive** (a van called a truck) |
-| **Predicted not truck** | **False negative** (a truck missed) | Correct (true negative) |
+| | Actually Positive (Truck) | Actually Negative (Not Truck) |
+| --- | --- | --- |
+| **Predicted Positive ("truck")** | **True Positive (TP)** (correct) | **False Positive (FP)** (incorrectly flagged as truck) |
+| **Predicted Negative ("not truck")** | **False Negative (FN)** (truck missed) | **True Negative (TN)** (correct) |
 
-- A **false positive** is a prediction of "yes" when the truth is "no". It wastes an analyst's time and may point toward the wrong thing.
-- A **false negative** is a prediction of "no" when the truth is "yes". The important image may never be looked at.
+- **False Positive:** Predicting positive when the actual label is negative (for example, calling a van a truck). This can waste review time or point to the wrong item.
+- **False Negative:** Predicting negative when the actual label is positive (for example, missing an actual truck). A relevant item can be overlooked.
 
-Both are possible in the same system. **Reducing one can increase the other**, for example when a classifier raises or lowers its decision threshold. No threshold guarantees a correct prediction every time.
+Adjusting a decision threshold often trades off false positives against false negatives—lowering the threshold to catch more positives can increase false positives, while raising it can reduce false positives at the cost of more false negatives.
 
-### Why errors happen: unrepresentative training data
+### Unrepresentative Training Data and Bias
 
-A network learns from its training examples and may generalize to new ones, but its reliability can drop when new images differ substantially from what it has seen. Suppose the Harbor-17 classifier is trained **only on daytime images from one fixed camera facing a loading dock**. When it meets new images, such as **night-time photographs, rain, or a different camera angle**, it performs poorly. Maybe it calls dark, blurry trucks "not truck", producing false negatives, because it never learned what those look like. The model may be functioning as programmed; the training examples simply did not represent the full range of conditions in which it is being used.
+If a classifier is trained only on clear daytime images from one fixed camera angle, it may struggle on dark nighttime photos, bad weather, or unfamiliar angles—causing missed detections (false negatives) or other errors. Overall accuracy can also look deceptively high if an evaluation set rarely includes difficult or underrepresented cases.
 
-The same principle matters for fairness. If a training set over-represents some situations or groups, the model may work well for them and badly for others, and its overall accuracy figure can hide this. Good evaluation checks performance *separately* across different kinds of cases.
+> **Two Meanings of "Bias":**
+> - **Data / sampling bias:** Skewed or unrepresentative training data that causes systematic performance gaps across conditions or groups.
+> - **Bias parameter:** A numerical offset added inside a neuron's calculation (equivalent to shifting a threshold).
 
-> **Two meanings of "bias": do not confuse them.**
-> - **Bias in training data:** the examples are skewed or unrepresentative, so predictions are systematically worse in some situations. This is a data and fairness problem.
-> - **The bias parameter:** a number added to a neuron's sum (equivalent to moving the threshold, Section 3). This is ordinary arithmetic, not unfairness.
+### Confidence Scores Are Not Guarantees
 
-### Confidence scores are not guarantees
+A model score such as `0.88` is an internal model output, not automatically a calibrated real-world probability that the prediction is right. High scores can still occur on wrong predictions, especially when inputs differ from the training distribution.
 
-Many classifiers output a **confidence score**, such as 0.88. It is tempting to read that as "88% chance this is a truck". Do not. A score is the model's internal output. It is **not** automatically a well-calibrated probability: without evidence of calibration, `0.88` should not be interpreted as an 88% real-world chance that the prediction is correct. Scores can be high even when a model is wrong, especially on images unlike its training data.
+### Why Independent Verification Matters
 
-### Why independent verification is essential
+A model prediction indicates a pattern match to learned features—it is not proof of what happened in the real world.
 
-Roughly speaking, a prediction means the model detected patterns it associates with the "truck" label. It does not independently establish what the vehicle is, and it does not confirm anything about an event. Treat the output as a **lead** to check, not proof.
+**Basic Verification Checklist:**
 
-**How to verify a lead (fictional, general checklist):**
+- [ ] **Source check:** Confirm the original image and record ID match the prediction.
+- [ ] **Context & metadata:** Check timestamps, location details, and metadata while keeping potential inaccuracies or missing fields in mind.
+- [ ] **Corroboration:** Look for independent supporting or conflicting evidence rather than relying on one signal.
+- [ ] **Human judgment:** Have a qualified reviewer inspect the actual evidence and note uncertainty.
 
-- [ ] **Original source:** Look at the original image and confirm which record the score refers to.
-- [ ] **Metadata and time:** Check any available date, time, or image metadata; note that metadata can be incomplete or unreliable.
-- [ ] **Independent corroboration:** Look for other information that supports or challenges the interpretation.
-- [ ] **Human review:** Have a person inspect the image and record remaining uncertainty rather than relying on the score alone.
-
-> **Check yourself.** A classifier trained only on daytime images misses a truck in a night photo. Is this a false positive or a false negative, and why did it happen?
-> **Answer:** A false negative (an actual truck was predicted "not truck"). It happened because the training data did not represent night conditions.
+> **Check yourself.** A model trained only on daytime photos misses a truck at night. Is that a false positive or a false negative, and why?  
+> **Answer:** A false negative (an actual truck predicted as "not truck"), caused by training data that did not represent nighttime conditions.
 
 ---
 
 ## 8. Activity B: Evaluate an AI Lead
 
-**Scenario ** In Harbor-17, an invented classifier flagged some roadside images as "truck". A supervisor asks you to evaluate eight results. For this exercise, a test set of images has been labeled by trained reviewers, so the true category is known. All data below is invented.
+**Scenario:** In the fictional Harbor-17 exercise, a classifier flagged roadside images as "truck" or "not truck" with an accompanying score for the predicted class. Below is a small eight-image test table with known reference labels ("Verified actual") for practice.
 
-| Image ID | Model prediction | Score for predicted class | Verified actual |
-|---|---|---|---|
+| Image ID | Model Prediction | Score (Predicted Class) | Verified Actual |
+| --- | --- | --- | --- |
 | V-01 | truck | 0.91 | truck |
 | V-02 | truck | 0.88 | delivery van |
 | V-03 | not truck | 0.79 | car |
@@ -767,143 +654,124 @@ Roughly speaking, a prediction means the model detected patterns it associates w
 | V-07 | truck | 0.55 | car |
 | V-08 | not truck | 0.60 | car |
 
-*Inputs* to the model were numerical features extracted from each image. *Predicted outputs* are the "Model prediction" and score columns. Each score belongs to the **class that the model predicted** (including "not truck"); these are fictional scores, not validated probabilities. "Verified actual" is the exercise's assumed reference label, based on fictional human review.
+### Worked Example: Image V-02
 
-### Worked example: image V-02
+1. **Read prediction:** Model predicts `"truck"` with score `0.88`.
+2. **Check reference label:** Verified actual is `"delivery van"` (not a truck, so negative).
+3. **Classify outcome:** Predicted positive (`"truck"`) when actually negative $\rightarrow$ **False Positive**.
+4. **Assess score:** Even a relatively high score (`0.88`) can be wrong (for instance, a boxy van can share visual traits with trucks).
+5. **Action:** Treat as a prompt to inspect the image, not proof of a truck.
 
-1. **Read the lead.** The model says "truck" with score 0.88.
-2. **Compare with verified information.** Reviewers recorded the vehicle as a **delivery van**. Treat "truck" as positive, so a van counts as "not a truck".
-3. **Name the result.** Predicted truck, actually not truck: a **false positive**.
-4. **Interpret the score.** The score of 0.88 was high, yet the prediction was wrong. High scores do not guarantee correctness.
-5. **Decide what the lead is worth.** It is not evidence that a truck was near the warehouse. It is a prompt to look at the image.
+### Practice Questions
 
-A plausible cause: boxy rear and large size are exactly the features our neurons weighted heavily (Section 3), and vans share them.
+**Q1.** Classify V-01, V-04, and V-07 as True Positive, False Positive, True Negative, or False Negative.
 
-### Practice questions
+**Q2.** Count the total True Positives, False Positives, True Negatives, and False Negatives across all eight images.
 
-**Q1.** Classify each of V-01, V-04 and V-07 as true positive, false positive, true negative or false negative.
+**Q3.** What fraction (and percentage) of the eight predictions match the verified actual labels?
 
-**Q2.** Count the true positives, false positives, true negatives and false negatives across all eight images.
+**Q4.** Image V-06 has a score of `0.93` for `"not truck"`. Why is it risky to treat `0.93` as a guaranteed $93\%$ real-world certainty and skip looking at the image?
 
-**Q3.** What fraction of the eight predictions were correct?
+**Q5.** If nearly all training and test examples in this exercise were taken in daylight, what risk arises when deploying on nighttime images, and which error type should you watch closely?
 
-**Q4.** V-06 has a score of 0.93 for its predicted class, "not truck". An analyst says, "So there's a 93% chance it's not a truck, and we can ignore it." Explain what is wrong with this reasoning.
+**Q6.** Image V-05 is a True Positive. Why does a correct `"truck"` prediction on that image still not prove involvement in a specific event?
 
-**Q5.** Suppose the training images were all daytime and all but one of the test images in this table are daytime. What could go wrong when the classifier is used on night-time images, and which error type would you watch for?
+**Optional Q7 (Precision).** Among all images predicted as `"truck"`, what fraction were actually trucks?
 
-**Q6.** The classifier flags V-05 (a true positive). Explain why this still does not establish that a truck was involved in any real-world event.
+**Optional Q8 (Recall).** Among all images that were actually trucks, what fraction did the model predict as `"truck"`?
 
-**Optional Q7 — Precision, in plain language.** Of the images the model **flagged as trucks**, how many really were trucks? What fraction is that? (This is called **precision**.)
+### Answer Key
 
-**Optional Q8 — Recall, in plain language.** Of the images that **actually were trucks**, how many did the model find? What fraction is that? (This is called **recall**.)
-
-### Answer key
-
-**A1.** V-01: predicted truck, actually truck = **true positive**. V-04: predicted not truck, actually truck = **false negative**. V-07: predicted truck, actually car = **false positive**.
+**A1.**
+- **V-01:** Predicted `"truck"`, actually `"truck"` $\rightarrow$ **True Positive**.
+- **V-04:** Predicted `"not truck"`, actually `"truck"` $\rightarrow$ **False Negative**.
+- **V-07:** Predicted `"truck"`, actually `"car"` $\rightarrow$ **False Positive**.
 
 **A2.**
 
-| Result | Images | Count |
-|---|---|---|
-| True positive | V-01, V-05 | 2 |
-| False positive | V-02, V-07 | 2 |
-| True negative | V-03, V-06, V-08 | 3 |
-| False negative | V-04 | 1 |
+| Outcome | Images | Count |
+| --- | --- | --- |
+| True Positive (TP) | V-01, V-05 | $2$ |
+| False Positive (FP) | V-02, V-07 | $2$ |
+| True Negative (TN) | V-03, V-06, V-08 | $3$ |
+| False Negative (FN) | V-04 | $1$ |
 
-The total is 2 + 2 + 3 + 1 = 8, as expected.
+Total = $2 + 2 + 3 + 1 = 8$.
 
-**A3.** Correct predictions = 2 true positives + 3 true negatives = 5 of 8, or **62.5% accuracy**. That is the fraction of all eight predictions that matched the reference labels.
+**A3.** Correct predictions = $\text{TP} + \text{TN} = 2 + 3 = 5$ out of $8$, or $\frac{5}{8} = 62.5\%$.
 
-**A4.** The score is the model's internal output, not a verified or calibrated probability, so "93%" cannot be read as a real-world chance. The test table also shows high scores are not a guarantee (V-02 scored 0.88 and was wrong). The image should be checked, not ignored. In this table V-06 happens to be correct, but we only know that because it was verified.
+**A4.** A model score is not automatically a calibrated real-world probability, and high scores can still be wrong (as seen with V-02 at `0.88`). Scores should guide review rather than replace checking the evidence.
 
-**A5.** The model has little experience of night conditions, so its predictions there may be unreliable. Expect more **false negatives** (trucks missed in dark, blurry images) and possibly more false positives too. The table's mostly daytime test set would *hide* this problem, so the 62.5% figure may overstate real performance on night images.
+**A5.** Nighttime lighting and lower visibility differ from daytime training images, which can degrade reliability and increase **false negatives** (missed trucks) as well as other errors. A mostly daytime test set can mask nighttime performance drops.
 
-**A6.** The prediction addresses the image's appearance, not who was driving or whether a vehicle was involved in an event. The original source, time, metadata and independent corroborating information still need review. A "truck" prediction is at most a reason to look closer.
+**A6.** Identifying a vehicle type in an image does not by itself establish timing, context, or involvement in any real-world event; source details, metadata, and independent evidence still require verification.
 
-**Optional A7 — Precision.** The model flagged **4 images** as trucks: V-01, V-02, V-05 and V-07. **2 of those 4** really were trucks (V-01 and V-05). Therefore **precision = 50%**: half of what it flagged was correct.
+**Optional A7.** The model predicted `"truck"` on $4$ images (V-01, V-02, V-05, V-07), and $2$ were actual trucks (V-01, V-05), giving precision $= \frac{2}{4} = 50\%$.
 
-**Optional A8 — Recall.** There were **3 actual trucks** (V-01, V-04 and V-05). The model found **2 of those 3** (V-01 and V-05). Therefore **recall = 2/3 ≈ 66.7%**: it found about two-thirds of the trucks that were present.
+**Optional A8.** There were $3$ actual trucks (V-01, V-04, V-05), and the model predicted `"truck"` on $2$ of them (V-01, V-05), giving recall $= \frac{2}{3} \approx 66.7\%$.
 
 ---
 
 ## 9. End-of-Chapter Review
 
-### Summary
+### Key Takeaways
 
-- **Connectionist AI** learns patterns using many connected artificial neurons, with knowledge stored in numerical **weights**.
-- An **artificial neuron** computes a weighted sum of its inputs and applies an **activation** to produce an output. It is a loose, simplified inspiration from biology.
-- **Layers** (input, hidden, output) let a network combine features step by step. A **forward pass** moves data from input to output. Hidden neurons' neat labels in our toy example are illustrations, not literal rules.
-- **Training** adjusts weights using labeled examples and error feedback. **Inference** uses the fixed learned weights on new inputs.
-- **Arrays and matrices** store pixel values, features and weights. The number of weights feeding each neuron must match the number of inputs it receives. Hash tables, graphs, BFS and DFS support the surrounding workflow but do not classify images.
-- Models make **false positives** and **false negatives**, and unrepresentative training data makes these errors more likely.
-- A prediction is a **lead**, never established evidence, until independently verified.
+- **Connectionist AI** learns patterns across connected artificial neurons using numerical parameters like weights.
+- **Artificial neurons** compute weighted combinations of inputs and apply activation rules; they are loosely inspired by biology rather than literal biological cells.
+- **Layers** enable multi-step feature combinations during a **forward pass** from input to output.
+- **Training** updates parameters using examples and error feedback; **inference** applies fixed parameters to new inputs.
+- **Arrays and matrices** store numerical inputs, features, and weights; data structures like hash tables and graphs support organization and lookup/traversal rather than image classification.
+- **False positives** and **false negatives** arise naturally in classification, especially when training data is unrepresentative.
+- Model outputs are **leads**, not verified proof, until independently checked.
 
-### Glossary
+### Quick Glossary
 
-| Term | Plain-English meaning |
-|---|---|
-| **Connectionist AI** | AI that learns patterns using many simple, connected numerical units |
-| **Artificial neuron** | A small calculation: weighted sum of inputs, then an activation |
-| **Feature / input** | A number describing something about an example |
-| **Weight** | A number controlling how strongly an input influences a neuron |
-| **Activation** | The rule that turns a neuron's sum into its output |
-| **Bias parameter** | A number added to a neuron's sum (equivalent to shifting the threshold) |
-| **Layer** | A group of neurons at the same stage of the network |
-| **Hidden layer** | A layer between the input and the output |
-| **Forward pass** | Moving data from input to output through the network |
-| **Label** | The correct answer, supplied by a person, for a training example |
-| **Training** | Adjusting model parameters using examples (labeled examples in this supervised task) |
-| **Inference** | Using trained model parameters to make predictions without updating them |
-| **Generalization** | Making useful predictions on new examples not used for training |
-| **Held-out examples** | Examples kept out of weight updates to evaluate performance |
-| **False positive** | Predicted "yes" when the truth is "no" |
-| **False negative** | Predicted "no" when the truth is "yes" |
-| **Precision** | Of everything the model flagged as positive, how much was actually positive? |
-| **Recall** | Of everything actually positive, how much did the model successfully flag? |
-| **Bias in training data** | Training examples that are skewed or unrepresentative |
-| **Confidence score** | A model's output number; not automatically a true probability |
+- **Activation:** Function or rule that maps a neuron's combined input to an output.
+- **Bias (parameter):** Offset term inside a neuron calculation (equivalent to shifting a threshold).
+- **Bias (data):** Skewed or unrepresentative training data leading to uneven performance.
+- **Confidence / model score:** A numerical output from a model; not automatically a calibrated probability.
+- **False negative (FN):** Actual positive predicted as negative.
+- **False positive (FP):** Actual negative predicted as positive.
+- **Forward pass:** Computing outputs layer by layer from input to output.
+- **Generalization:** Performing well on unseen data drawn from target conditions, not just training data.
+- **Held-out data:** Examples set aside from training updates to evaluate generalization.
+- **Inference:** Running a trained model on new inputs with fixed parameters.
+- **Overfitting:** Fitting training data too closely (including noise/quirks) at the expense of generalization.
+- **Precision:** $\frac{\text{TP}}{\text{TP} + \text{FP}}$ — fraction of positive predictions that are actually positive.
+- **Recall:** $\frac{\text{TP}}{\text{TP} + \text{FN}}$ — fraction of actual positives that are predicted positive.
+- **Training:** Adjusting model parameters using data and feedback.
+- **Weight:** Multiplier controlling how strongly an input affects a neuron.
 
-### Review questions
+### Review Questions
 
-**1. What is the main difference between a fixed-rule program and a neural network?**
-A fixed-rule program uses decision rules explicitly specified by a programmer. A neural-network model learns many numerical parameter values from examples, while the algorithms and overall model design remain specified.
+1. **How does a learned neural model differ from a fixed-rule program?**  
+   A fixed-rule program relies on rules explicitly coded by a programmer, whereas a neural model learns numerical parameter values from training examples within a defined model and algorithm.
+2. **What distinguishes training from inference?**  
+   Training updates model parameters using data and error feedback; inference uses fixed parameters to predict on new inputs.
+3. **In the single-neuron example ($w_1 = 2, w_2 = 1$, threshold $1.5$), what is the output for $x_1 = 0.5, x_2 = 0.4$?**  
+   The weighted sum is $(2 \times 0.5) + (1 \times 0.4) = 1.4 < 1.5$, so the output is $0$.
+4. **Why might a model perform well on a test set yet struggle in real deployment?**  
+   Deployment inputs may differ from the training and test data (such as lighting, angles, or domain shifts), hurting generalization.
+5. **Why shouldn't a high score like `0.88` be treated as proof of an event?**  
+   It is a model prediction about image features, not a verified fact or guaranteed probability, and requires independent verification.
 
-**2. What is the difference between training and inference?**
-During training the model parameters are adjusted using examples. During ordinary inference, the trained parameters remain fixed while the model makes a prediction.
+### Common Pitfalls to Watch For
 
-**3. In the neuron example (`w1 = 2`, `w2 = 1`, threshold 1.5), what is the output for `x1 = 0.5`, `x2 = 0.4`?**
-(2 x 0.5) + (1 x 0.4) = 1.4, which is below 1.5, so the output is 0.
-
-**4. Give one reason a classifier might do poorly on new images even if it did well in testing.**
-The new images may differ from the training and test data (for example, different lighting or camera angle), so the learned patterns do not apply well.
-
-**5. Why can't a "truck, 0.88" result be used as proof about a real-world event?**
-It is a prediction about image appearance, not a verified fact. The score is not a guaranteed probability, and the model's errors, the data's limitations, and the image's origin all need independent checking.
-
-### Misconceptions to avoid
-
-1. **"Neural networks work like human brains."** They are loosely inspired by brains and are really weighted arithmetic.
-2. **"Neural networks do not use algorithms."** A network is a model trained and run using algorithms; its learned parameters do not replace the programmed computations.
-3. **"The model learns from every image it sees."** Not during ordinary inference. Parameter updates require a training or learning process.
-4. **"A high confidence score means the answer is correct."** Scores can be high and wrong.
-5. **"Data structures like BFS or hash tables classify the images."** They organize and retrieve. The network predicts.
-6. **"More data always means fairer results."** Quantity alone does not guarantee representative data or fair performance. A large but skewed dataset can still mislead.
-7. **"The AI says it, so it's evidence."** A prediction is a lead until verified.
+1. Treating neural networks as literal human brains rather than mathematical models.
+2. Assuming neural networks don't use algorithms.
+3. Assuming a model updates its weights during normal inference on new inputs.
+4. Treating a high model score as guaranteed accuracy.
+5. Confusing record lookup/graph traversal (hash tables, BFS/DFS) with visual classification.
+6. Assuming more data automatically eliminates sampling bias or guarantees fairness.
+7. Treating an unverified model prediction as established evidence.
 
 ---
 
 ## 10. References
-**Introductory online resources:**
 
-- Google for Developers, *Machine Learning Crash Course*, [Neural networks: Nodes and hidden layers](https://developers.google.com/machine-learning/crash-course/neural-networks/nodes-hidden-layers) — neurons, weights, bias, and layers.
-- Google for Developers, *Machine Learning Crash Course*, [Neural networks: Activation functions](https://developers.google.com/machine-learning/crash-course/neural-networks/activation-functions) — how outputs are transformed.
-- Google for Developers, *Machine Learning Crash Course*, [Classification: Accuracy, recall, precision, and related metrics](https://developers.google.com/machine-learning/crash-course/classification/accuracy-precision-recall) — confusion-matrix terminology and evaluation metrics.
-- Google for Developers, *Machine Learning Crash Course*, [Overfitting](https://developers.google.com/machine-learning/crash-course/overfitting/overfitting) — held-out data and generalization.
-
-**Course references:**
-
-- Brookshear, J. G., and Brylow, D., *Computer Science: An Overview*.
-- Russell, S., and Norvig, P., *Artificial Intelligence: A Modern Approach*.
-- The project's approved module scope and final DSA chapter.
-
-
+- Google for Developers, *Machine Learning Crash Course*: [Neural networks: Nodes and hidden layers](https://developers.google.com/machine-learning/crash-course/neural-networks/nodes-hidden-layers)
+- Google for Developers, *Machine Learning Crash Course*: [Neural networks: Activation functions](https://developers.google.com/machine-learning/crash-course/neural-networks/activation-functions)
+- Google for Developers, *Machine Learning Crash Course*: [Classification: Accuracy, recall, precision, and related metrics](https://developers.google.com/machine-learning/crash-course/classification/accuracy-precision-recall)
+- Google for Developers, *Machine Learning Crash Course*: [Overfitting](https://developers.google.com/machine-learning/crash-course/overfitting/overfitting)
+- Brookshear, J. G., & Brylow, D., *Computer Science: An Overview*.
+- Russell, S., & Norvig, P., *Artificial Intelligence: A Modern Approach*.
